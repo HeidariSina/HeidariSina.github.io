@@ -2,522 +2,1094 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@1,300&display=swap" rel="stylesheet">
-    <link rel="icon" href="Photo/title.svg">
-    <title>Sina Heidari</title>
+    <title>Sina Heidari - Electronic Engineer</title>
     <style>
-  body{
-  margin: 0;
-  padding: 0;
-  text-align: center;
-  width: 100vw;
-  background-color: #e9c46a;
-  overflow-x: hidden;
-  color: white;
-}
-.main{
-  padding:1rem 0 0rem 0;
-}
-nav{
-  margin : 0 auto 2rem auto;
-  padding: 0.5rem 0 0.5rem 0;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-around;
-  align-items: center;
-  min-height: 3rem;
-  background-color: #264653;
-  width: 80%;
-  border-radius: 50rem;
-  border: 0.2rem solid #2a9d8f;
-}
-a , .nav_content{
-  text-decoration: none;
-  color: white;
-  font-family: 'Fira Sans', sans-serif;
-  letter-spacing: 0.1rem ;
-  font-size: 1.2rem;
-  min-width: 6rem;
-}
-h1{
-  margin-bottom: 0;
-}
-.about_me{
-  background-image: linear-gradient(#264653 , #2a8f83);
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-around;
-  width: 80%;
-  min-height: 35rem;
-  margin-left: auto;
-  margin-right: auto;
-  padding: 4rem 0 4rem 0;
-  border-radius: 3rem;
-}
-.main_photo{
-  min-width: 15rem;
-  max-width: 22%;
-  margin: auto 2rem auto 2rem;
-  border-radius: 50rem;
-  filter: grayscale(50%);
-}
-.content{
-  margin: auto 2rem auto 2rem;
-}
-.about_me_title{
-  margin-bottom: 1.5rem;
-  font-style: oblique;
-  font-family: 'Fira Sans', sans-serif;
-}
-.main_text{
-  width: 35vw;
-  word-wrap: break-word;
-  margin : 0.5rem auto 0.5rem auto;
-  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-  font-family: 'Fira Sans', sans-serif;
-}
-.career{
-  padding:2rem 0 2rem 0 ;
-}
-.head1{
-  margin: 0;
-}
-.section{
-  margin: 1rem auto 0 auto;
-  border-radius: 5rem;
-  width: 70%;
-  box-shadow: 0.3rem 0.5rem 0.5rem black;
-  text-align: left;
-  padding: 2rem 2rem 2rem 2rem;
-  background-size: cover;
-  background-repeat: no-repeat;
-    
-}
-.st{
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
-  font-size: 1.125rem;
-  font-weight: lighter;
-  margin-left: 1rem;
-}
-.sth{
-  font-family: sans-serif;
-  font-weight: normal;
-  text-align: center;
-}
-li{
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
-  font-size: 1.125rem;
-  line-height: 2rem;
-  font-weight: lighter;
-  list-style-type :disc;
-}
-.PS{
-  background-image: url(Photo/ps.jpg);
-  background-position: center;
-}
-.pro_h3{
-  margin-top: 2rem;
-  margin-bottom: 0rem;
-  font-style: oblique;
-}
-.pro_p{
-  margin: 0;
-  font-weight:lighter ;
-}
-.knowledge{
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
-  text-align: center;
-  padding-bottom: 4rem;
-  padding-top: 2rem;
-}
-.cb{
-    color:#264653;
-}
-.title{
-  margin: 2rem 0rem 2rem 0; 
-  font-style: italic;
-}
-.title_2{
-  font-weight: 500;
-  font-size: 1.5rem;
-  font-style: italic;
-}
-.title_section{
-  text-align: center;
-  margin-left: 2rem;
-  margin-bottom: 2rem;
-  font-style: italic;
-}
-.cards{
-  display: flex;
-  justify-content: left;
-  overflow-x: scroll;
-  scroll-behavior: auto;
-    
-}
-.card{
-  cursor: grab;
-  min-width: 10rem;
-  min-height: 10rem;
-  border: 0.25rem solid #2a9d8f;
-  border-radius: 2.5rem;
-  margin-right: 1rem;
-  margin-left: 1rem;
-  background-color: #264653;
-  margin-bottom: 2rem;
-  box-shadow: 0.4rem 0.9rem 0.9rem black;
-}
-.head3{
-  font-size: 1rem;
-  font-weight:500;
-  font-family: 'Fira Sans', sans-serif;
-  letter-spacing: 0.12rem;
-  font-style: italic;
-}
-.title_logo{
-  margin-top: 1rem;
-  height: 5rem;
-  width: 5rem;
-}
-.showdetail{
-  border: 0.5rem solid #2a9d8f;
-  border-radius: 7.5rem;
-  display: flex;
-  justify-content: space-around;
-  width: 50%;
-  height: 20%;
-  margin-top: 5rem;
-  padding: 2rem;
-  margin-left: auto;
-  margin-right: auto;
-  background-color: #264653;
-  flex-wrap: wrap;
-}
-.showdetail_img{
-  width: 10rem;
-  margin-right: 1rem;
-  margin-left: 1rem;
-}
-.showdetail_text{
-  word-wrap: break-word;
-  width: 25vw;
-  margin-left: auto;
-  margin-right: auto;
-}
-.contact_me{
-  padding:0.5rem 0 2rem 0;
-  background-color: #264653;
-}
-.contact_me_class{
-  padding-top: 1rem;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-evenly;
-}
-.h4{
-  font-size: 1.5rem;
-  text-align: center;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-  font-weight: lighter;
-  font-style: italic;
-}
-.logo {
-  width: 3rem;
-  cursor: pointer;
-}
-::-webkit-scrollbar {
-  width: 0rem;
-  height: 0rem;
-  }
-::-webkit-scrollbar-track {
-  box-shadow: inset 0 0 5px rgba(0,0,0,0); 
-  border-radius: 50rem;
-  }
-::-webkit-scrollbar-thumb {
-  background: white; 
-  border-radius: 50rem;
-  }
-::-webkit-scrollbar-thumb:hover {
-  background: whitesmoke; 
-  }
-      @media (max-width : 1000px) {
-        .content{
-          margin-bottom : 3rem;
-        }
-        .about_me{
-          padding-top: 0rem;
+      :root {
+        /* Theme variables */
+        --background: oklch(0.12 0.02 240);
+        --foreground: oklch(0.95 0.01 240);
+        --card: oklch(0.15 0.02 240);
+        --card-foreground: oklch(0.95 0.01 240);
+        --primary: oklch(0.65 0.15 200);
+        --primary-foreground: oklch(0.95 0.01 240);
+        --secondary: oklch(0.2 0.02 240);
+        --secondary-foreground: oklch(0.8 0.01 240);
+        --muted: oklch(0.25 0.02 240);
+        --muted-foreground: oklch(0.65 0.01 240);
+        --accent: oklch(0.55 0.12 180);
+        --accent-foreground: oklch(0.95 0.01 240);
+        --border: oklch(0.25 0.02 240);
+        --chart-3: oklch(0.7 0.18 160);
+        --chart-4: oklch(0.6 0.14 220);
+        --radius: 0.5rem;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: var(--background);
+        color: var(--foreground);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Oxygen, Ubuntu, Cantarell, sans-serif;
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      a {
+        color: var(--muted-foreground);
+        text-decoration: none;
+        font-size: inherit;
+        font-weight: inherit;
+        line-height: inherit;
+        font-family: inherit;
+      }
+
+      a:hover {
+        color: var(--primary);
+      }
+
+      /* Navigation */
+      .navigation {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 50;
+        background-color: color-mix(
+          in srgb,
+          var(--background) 80%,
+          transparent
+        );
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .nav-container {
+        max-width: 1152px;
+        margin: 0 auto;
+        padding: 1rem 1.5rem;
+      }
+
+      .nav-flex {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .nav-logo {
+        font-size: 1.25rem;
+        font-family: "Courier New", monospace;
+        font-weight: 600;
+        color: var(--foreground);
+        text-decoration: none;
+      }
+
+      .nav-menu {
+        display: none;
+        align-items: center;
+        gap: 2rem;
+        list-style: none;
+      }
+
+      .nav-link {
+        color: var(--muted-foreground);
+        text-decoration: none;
+        transition: color 0.2s ease-in-out;
+        font-weight: 500;
+      }
+
+      .nav-link:hover {
+        color: var(--primary);
+      }
+
+      @media (min-width: 768px) {
+        .nav-menu {
+          display: flex;
         }
       }
-      @media screen and (max-width : 600px ){
-        .nav_content{
-          min-width: 11rem;
-          border-radius: 50rem;
+
+      /* Hero Section */
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1.5rem;
+        padding-top: 5rem;
+      }
+
+      .hero-container {
+        max-width: 1152px;
+        margin: 0 auto;
+      }
+
+      .hero-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3rem;
+      }
+
+      .hero-text {
+        flex: 1;
+        text-align: center;
+      }
+
+      .hero-title {
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: var(--foreground);
+        margin-bottom: 1.5rem;
+        text-wrap: balance;
+      }
+
+      .hero-description {
+        font-size: 1.25rem;
+        color: var(--muted-foreground);
+        margin-bottom: 2rem;
+        line-height: 1.6;
+        text-wrap: pretty;
+      }
+
+      .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        justify-content: center;
+      }
+
+      .btn-primary {
+        background-color: var(--primary);
+        color: var(--primary-foreground);
+        padding: 0.75rem 2rem;
+        border-radius: var(--radius);
+        font-weight: 500;
+        text-decoration: none;
+        transition: background-color 0.2s;
+        text-align: center;
+        border: none;
+      }
+
+      .btn-primary:hover {
+        background-color: color-mix(in srgb, var(--primary) 90%, black);
+      }
+
+      .btn-secondary {
+        border: 1px solid var(--border);
+        color: var(--foreground);
+        padding: 0.75rem 2rem;
+        border-radius: var(--radius);
+        font-weight: 500;
+        text-decoration: none;
+        transition: background-color 0.2s;
+        text-align: center;
+        background: transparent;
+      }
+
+      .btn-secondary:hover {
+        background-color: var(--accent);
+      }
+
+      .hero-image {
+        flex-shrink: 0;
+      }
+
+      .profile-image {
+        width: 15rem;
+        height: 15rem;
+        border-radius: 50%;
+        overflow: hidden;
+        border: 4px solid color-mix(in srgb, var(--primary) 20%, transparent);
+      }
+
+      .profile-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      @media (min-width: 1024px) {
+        .hero-content {
+          flex-direction: row;
+          align-items: center;
         }
-        .about_me{
-          padding-top: 1rem;
+        .hero-text {
+          text-align: left;
         }
-        nav{
-           border-radius : 2rem
-          }
-      @media screen and (max-width : 400px){
-        a{
-          width: 8.28rem;
-          margin-top: 0.5rem;
+        .hero-title {
+          font-size: 3.75rem;
+        }
+        .hero-buttons {
+          flex-direction: row;
+          justify-content: flex-start;
         }
       }
+
+      @media (min-width: 640px) {
+        .hero-buttons {
+          flex-direction: row;
+          justify-content: center;
+        }
+      }
+
+      /* Section Styles */
+      .section {
+        padding: 5rem 1.5rem;
+      }
+
+      .section-bg {
+        background-color: var(--card);
+      }
+
+      .section-container {
+        max-width: 1152px;
+        margin: 0 auto;
+      }
+
+      .section-title {
+        font-size: 1.875rem;
+        font-weight: bold;
+        color: var(--foreground);
+        margin-bottom: 3rem;
+        text-align: center;
+      }
+
+      .section-title-left {
+        text-align: left;
+      }
+
+      /* Card Styles */
+      .card {
+        background-color: var(--card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        overflow: hidden;
+      }
+
+      .card-content {
+        padding: 1.5rem;
+      }
+
+      .card-content-lg {
+        padding: 2rem;
+      }
+
+      /* Badge Styles */
+      .badge {
+        display: inline-block;
+        padding: 0.25rem 0.75rem;
+        border-radius: calc(var(--radius) * 0.5);
+        font-size: 0.75rem;
+        font-weight: 500;
+        margin: 0.125rem;
+      }
+
+      .badge-outline {
+        border: 1px solid var(--border);
+        color: var(--foreground);
+        background: transparent;
+      }
+
+      .badge-secondary {
+        background-color: var(--secondary);
+        color: var(--secondary-foreground);
+      }
+
+      .badge-default {
+        background-color: var(--primary);
+        color: var(--primary-foreground);
+      }
+
+      /* Grid Layouts */
+      .grid {
+        display: grid;
+        gap: 2rem;
+      }
+
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .grid-4 {
+        grid-template-columns: 1fr;
+      }
+
+      @media (min-width: 768px) {
+        .grid-2 {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .grid-3 {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .grid-4 {
+          grid-template-columns: repeat(4, 1fr);
+        }
+      }
+
+      /* Tools Section */
+      .tools-card h3 {
+        font-size: 1.125rem;
+        font-weight: 600;
+        color: var(--foreground);
+        margin-bottom: 1rem;
+      }
+
+      .badge-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+
+      /* Education/Work Section */
+      .timeline-card {
+        background-color: var(--background);
+        border: 1px solid var(--border);
+      }
+
+      .timeline-flex {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+
+      .timeline-logo {
+        width: 5rem;
+        height: 5rem;
+        border-radius: var(--radius);
+        overflow: hidden;
+        border: 1px solid var(--border);
+        flex-shrink: 0;
+      }
+
+      .timeline-logo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .timeline-content {
+        flex: 1;
+      }
+
+      .timeline-header {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 1rem;
+      }
+
+      .timeline-title {
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: var(--foreground);
+        margin-bottom: 0.5rem;
+      }
+
+      .timeline-company {
+        color: var(--primary);
+        font-weight: 500;
+        margin-bottom: 0.5rem;
+      }
+
+      .timeline-description {
+        color: var(--muted-foreground);
+        line-height: 1.6;
+      }
+
+      .timeline-date {
+        color: var(--muted-foreground);
+        font-family: "Courier New", monospace;
+        margin-top: 1rem;
+      }
+
+      .timeline-highlight {
+        border-left: 2px solid var(--primary);
+        padding-left: 1rem;
+        margin-top: 1rem;
+      }
+
+      .timeline-highlight-accent {
+        border-left-color: var(--accent);
+      }
+
+      .timeline-highlight-chart3 {
+        border-left-color: var(--chart-3);
+      }
+
+      .timeline-highlight-chart4 {
+        border-left-color: var(--chart-4);
+      }
+
+      .timeline-highlight p {
+        font-size: 0.875rem;
+        color: var(--muted-foreground);
+      }
+
+      @media (min-width: 1024px) {
+        .timeline-flex {
+          flex-direction: row;
+          align-items: flex-start;
+        }
+        .timeline-header {
+          flex-direction: row;
+          justify-content: space-between;
+          align-items: flex-start;
+        }
+        .timeline-date {
+          margin-top: 0;
+          margin-left: 2rem;
+        }
+      }
+
+      /* Contact Section */
+      .contact-container {
+        max-width: 896px;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .contact-description {
+        font-size: 1.25rem;
+        color: var(--muted-foreground);
+        margin-bottom: 3rem;
+        text-wrap: pretty;
+      }
+
+      .contact-card {
+        text-align: center;
+        padding: 2.5rem 1rem;
+      }
+
+      .contact-icon {
+        width: 3rem;
+        height: 3rem;
+        background-color: color-mix(in srgb, var(--primary) 10%, transparent);
+        border-radius: var(--radius);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 1rem;
+      }
+
+      .contact-icon svg {
+        width: 1.5rem;
+        height: 1.5rem;
+        color: var(--primary);
+      }
+
+      .contact-card h3 {
+        font-weight: 600;
+        color: var(--foreground);
+        margin-bottom: 0.5rem;
+      }
+
+      .contact-card p {
+        color: var(--muted-foreground);
+      }
+
+      /* Languages Section */
+      .language-card {
+        background-color: var(--background);
+        border: 1px solid var(--border);
+      }
+
+      .language-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 1rem;
+      }
+
+      .language-title {
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: var(--foreground);
+      }
+
+      .progress-bar {
+        width: 100%;
+        background-color: var(--muted);
+        border-radius: 9999px;
+        height: 0.5rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .progress-fill {
+        height: 0.5rem;
+        border-radius: 9999px;
+        background-color: var(--primary);
+      }
+
+      .progress-fill-accent {
+        background-color: var(--accent);
+      }
+
+      .progress-fill-chart3 {
+        background-color: var(--chart-3);
+      }
+
+      .progress-100 {
+        width: 100%;
+      }
+      .progress-83 {
+        width: 83.333333%;
+      }
+      .progress-60 {
+        width: 60%;
+      }
+      .progress-40 {
+        width: 40%;
+      }
+
+      .language-description {
+        font-size: 0.875rem;
+        color: var(--muted-foreground);
+      }
+      /* CV Download Section */
+      .cv-container {
+        max-width: 896px;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .cv-card-container {
+        max-width: 28rem;
+        margin: 0 auto;
+      }
+
+      .cv-card {
+        text-align: center;
+      }
+
+      .cv-card-content {
+        padding: 1.5rem;
+        text-align: center;
+      }
+
+      .cv-title {
+        font-size: 1.125rem;
+        font-weight: 600;
+        color: var(--foreground);
+        margin-bottom: 1rem;
+      }
+
+      .cv-description {
+        font-size: 0.875rem;
+        color: var(--muted-foreground);
+        margin-bottom: 1.5rem;
+        line-height: 1.6;
+      }
+
+      .cv-download-btn {
+        display: inline-block;
+      }
+
+      /* Footer */
+      .footer {
+        background-color: var(--background);
+        border-top: 1px solid var(--border);
+        padding: 3rem 1.5rem;
+      }
+
+      .footer-container {
+        max-width: 1152px;
+        margin: 0 auto;
+      }
+      .footer-bottom {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .footer-bottom p {
+        color: var(--muted-foreground);
+        font-size: 0.875rem;
+      }
+
+      @media (min-width: 768px) {
+        .footer-grid {
+          grid-template-columns: repeat(1, 1fr);
+        }
+        .footer-bottom {
+          flex-direction: row;
+          justify-content: space-between;
+        }
+      }
+
+      .space-y > * + * {
+        margin-top: 2rem;
       }
     </style>
   </head>
   <body>
-    <div class="main">
-      <nav class="Nav">
-        <a href="#about_me" class="nav_content">About Me</a>
-        <a href="#knowledge" class="nav_content">Skills</a>
-        <a href="Attachment/SinaHeidari_CV.pdf" class="nav_content">My CV</a>
-        <a href="#Projects" class="nav_content">Projects</a>
-        <a href="#Contact_Me" class="nav_content">Contact Me</a>
+    <!-- Navigation -->
+    <nav class="navigation">
+      <div class="nav-container">
+        <div class="nav-flex">
+          <a href="#" class="nav-logo">Sina Heidari</a>
+          <ul class="nav-menu">
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#tools" class="nav-link">Tools</a></li>
+            <li><a href="#working" class="nav-link">Working</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+            <li><a href="#languages" class="nav-link">Languages</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
 
-      </nav>
-      <div class="about_me" id="about_me">
-        <div class="content">
-          <h1 class="about_me_title">Hi There, I'm Sina</h1>
-          <p class="main_text">I'm a Programmer in Fields of Web & Phone Developing and Many Other Things</p>
-          <p class="main_text">and i Love to Work In Cyber Security field</p>
-          <p class="main_text">Also I'm a junior hacker</p>
-          <p class="main_text">I will obtain my Bachelor degree in Electrical Engineering at Amirkabir University of Technology (AUT) in Iran in July 2022</p>
-        </div>
-        <img src="Photo/Sina.webp" alt="Sina Heidari" class="main_photo" />
-      </div>
-    </div>
-    <div id="knowledge" class="knowledge" >
-      <h1 class="title cb">My Skills</h1>
-      <div>
-        <h2 class="title_section cb">Programming Language</h2>
-        <div class="cards" id="PL"></div>
-      </div>
-      <div>
-        <h2 class="title_section cb">libraries & Frameworks</h2>
-        <div class="cards" id="JL"></div>
-      </div>
-      <div>
-        <h2 class="title_section cb">Tools & Softwares</h2>
-        <div class="cards" id="TL"></div>
-      </div>
-      <div>
-        <h2 class="title_section cb">Adobe Products</h2>
-        <div class="cards" id="AP"></div>
-      </div>
-    </div>
-    <div id="Projects" class="career">
-      <div>
-        <h1 class="head1 cb">
-          My Projects
-        </h1>
-        </div>
-          <div class="section PS">
-            <ul id="proj"></ul>
-            <h4 class="h4">Toy Projects</h4>
-            <ul id="toyproj"></ul>
-            <h3 class="st">And Also I studied a lot of CE and CS Courses Like A.I , DataBases , Algorithm , Data Structure , Cyber Security and ...</h3>
+    <!-- Hero Section -->
+    <section id="about" class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1 class="hero-title">Electronic Engineer</h1>
+            <p class="hero-description">
+              Passionate about creating innovative electronic systems that
+              seamlessly connect hardware and software. My expertise lies in
+              circuit and PCB design, FPGA and microcontroller development, and
+              IoT solutions — delivering efficient, reliable, and future-ready
+              technologies.
+            </p>
+            <div class="hero-buttons">
+              <a href="#working" class="btn-primary">View My Work</a>
+              <a href="#contact" class="btn-secondary">Get In Touch</a>
+            </div>
           </div>
+          <div class="hero-image">
+            <div class="profile-image">
+              <img
+                src="./images/sina2.JPG"
+                alt="Sina Heidari - Electronic Engineer"
+              />
+            </div>
+          </div>
+        </div>
       </div>
-    </div>
-    <div id="Contact_Me" class="contact_me">
-      <h4 class="h4">You Can Easily Contact Me With Following Links</h4>
-      <div class="contact_me_class">
-        <a  href="https://github.com/HeidariSina" target="_blank">
-          <img
-            src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg"
-            alt="github logo"
-            class="logo"
-          />
-        </a>
-        <a href="https://t.me/SinaHeidari79" target="_blank">
-          <img
-            src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg"
-            alt="Telegram_Logo"
-            class="logo"
-          />
-        </a>
-        <a
-          href="https://www.linkedin.com/in/sinaheidari2000/"
-          target="_blank"
-        >
-          <img
-            src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Linkedin_circle.svg"
-            alt="linkedin logo"
-            class="logo"
-          />
-        </a>
-        <a
-          href="mailto: Sinaheidari2000@outlook.com?subject=WebSite"
-          target="_blank"
-        >
-          <img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Circle-icons-mail.svg" alt="mail logo" class="logo" />
-        </a>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section section-bg">
+      <div class="section-container">
+        <h2 class="section-title">Education</h2>
+        <div class="space-y">
+          <div class="card timeline-card">
+            <div class="card-content card-content-lg">
+              <div class="timeline-flex">
+                <div class="timeline-logo">
+                  <img
+                    src="./images/siegen.svg"
+                    alt="University of Siegen Logo"
+                  />
+                </div>
+                <div class="timeline-content">
+                  <div class="timeline-header">
+                    <div>
+                      <h3 class="timeline-title">
+                        Master of Science in Electronics Design and Technology
+                      </h3>
+                      <p class="timeline-company">Universität Siegen</p>
+                      <p class="timeline-description">
+                        “Specialized in semiconductors, circuit design, and PCB
+                        development. Thesis: Design and Build of an Event-Based
+                        Camera Technology.”
+                      </p>
+                    </div>
+                    <div class="timeline-date">2023 — 2025</div>
+                  </div>
+                  <div class="badge-container">
+                    <span class="badge badge-secondary">Semiconductors</span>
+                    <span class="badge badge-secondary">Circuit design</span>
+                    <span class="badge badge-secondary">PCB development</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card timeline-card">
+            <div class="card-content card-content-lg">
+              <div class="timeline-flex">
+                <div class="timeline-logo">
+                  <img src="./images/AUT.png" alt="Stanford Logo" />
+                </div>
+                <div class="timeline-content">
+                  <div class="timeline-header">
+                    <div>
+                      <h3 class="timeline-title">
+                        Bachelor of Science in Electrical Engineering
+                      </h3>
+                      <p class="timeline-company">
+                        Amir Kabir University of Technology
+                      </p>
+                      <p class="timeline-description">
+                        “Focused on FPGA, digital electronics, and
+                        hardware-software programming. Senior Project: Dynamic
+                        Full-Stack Development of Tehran’s Stock Market and
+                        Cryptocurrency Market.”
+                      </p>
+                    </div>
+                    <div class="timeline-date">2018 — 2023</div>
+                  </div>
+                  <div class="badge-container">
+                    <span class="badge badge-secondary">Digital Systems</span>
+                    <span class="badge badge-secondary">FPGA</span>
+                    <span class="badge badge-secondary">Programming</span>
+                    <span class="badge badge-secondary">IoT</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-    </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section id="tools" class="section">
+      <div class="section-container">
+        <h2 class="section-title">Tools & Technologies</h2>
+        <div class="grid grid-3">
+          <div class="card tools-card">
+            <div class="card-content">
+              <h3>Design & Simulation</h3>
+              <div class="badge-container">
+                <span class="badge badge-outline">KiCad</span>
+                <span class="badge badge-outline">SPICE</span>
+                <span class="badge badge-outline">LTspice</span>
+                <span class="badge badge-outline">Xilinx Vivado</span>
+                <span class="badge badge-outline">Xilinx ISE</span>
+                <span class="badge badge-outline"
+                  >Advanced Design System (ADS)</span
+                >
+                <span class="badge badge-outline">CubeMX</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card tools-card">
+            <div class="card-content">
+              <h3>Programming</h3>
+              <div class="badge-container">
+                <span class="badge badge-outline">C/C++</span>
+                <span class="badge badge-outline">C#</span>
+                <span class="badge badge-outline">Python</span>
+                <span class="badge badge-outline">VHDL</span>
+                <span class="badge badge-outline">Assembly</span>
+                <span class="badge badge-outline">MATLAB</span>
+                <span class="badge badge-outline">JavaScript</span>
+                <span class="badge badge-outline">HTML/CSS</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card tools-card">
+            <div class="card-content">
+              <h3>Platforms</h3>
+              <div class="badge-container">
+                <span class="badge badge-outline">Arduino</span>
+                <span class="badge badge-outline">Raspberry Pi</span>
+                <span class="badge badge-outline">STM32</span>
+                <span class="badge badge-outline">ESP32</span>
+                <span class="badge badge-outline">FPGA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Working Section -->
+    <section id="working" class="section section-bg">
+      <div class="section-container">
+        <h2 class="section-title section-title-left">
+          Previous Work Experience
+        </h2>
+        <div class="space-y">
+          <div class="card timeline-card">
+            <div class="card-content card-content-lg">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-title">Research Assistant</h3>
+                  <p class="timeline-company">Universität Siegen</p>
+                  <p class="timeline-description">
+                    Worked on LiDAR systems to enhance both hardware and
+                    software components, improving overall precision and
+                    reliability. Diagnosed and resolved system bottlenecks to
+                    ensure stable, high-performance operation. Led optimizations
+                    in high-frequency chair projects, streamlining processes and
+                    increasing efficiency.
+                  </p>
+                </div>
+                <div class="timeline-date">2025 - 2026</div>
+              </div>
+              <div class="badge-container">
+                <span class="badge badge-secondary"
+                  >Precision Optimization</span
+                >
+                <span class="badge badge-secondary"
+                  >High-Frequency Hardware</span
+                >
+                <span class="badge badge-secondary">System Stability</span>
+              </div>
+              <div class="timeline-highlight">
+                <p>
+                  Key Achievement: Significantly improved system accuracy,
+                  reliability, and operational efficiency across multiple
+                  complex projects.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card timeline-card">
+            <div class="card-content card-content-lg">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-title">
+                    Senior Software Developer & System Administrator
+                  </h3>
+                  <p class="timeline-company">H&B Software Studios</p>
+                  <p class="timeline-description">
+                    Designed and validated electronic circuits for medical
+                    devices, ensuring compliance with FDA regulations.
+                    Specialized in low-power analog circuits and biomedical
+                    signal processing for patient monitoring systems.
+                  </p>
+                </div>
+                <div class="timeline-date">2024 — 2025</div>
+              </div>
+              <div class="badge-container">
+                <span class="badge badge-secondary"
+                  >Server & Network Management</span
+                >
+                <span class="badge badge-secondary">IT Security</span>
+                <span class="badge badge-secondary">Software Development</span>
+                <span class="badge badge-secondary">Software Optimization</span>
+              </div>
+              <div class="timeline-highlight timeline-highlight-accent">
+                <p>
+                  Key Achievement: Ensured continuous system reliability and
+                  delivered business-critical applications efficiently while
+                  enhancing overall security and code quality.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card timeline-card">
+            <div class="card-content card-content-lg">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-title">Teaching Assistant</h3>
+                  <p class="timeline-company">Amir Kabir University</p>
+                  <p class="timeline-description">
+                    Supported lectures and labs in Logic Circuits, Computer
+                    Architecture, and Advanced Programming for over 100
+                    students. Designed practical exercises and advanced digital
+                    components, including accelerators and CPU-level modules, to
+                    clarify complex concepts and improve engagement. Provided
+                    one-on-one mentorship, helping students strengthen both
+                    theoretical understanding and coding proficiency.
+                  </p>
+                </div>
+                <div class="timeline-date">2022 — 2023</div>
+              </div>
+              <div class="badge-container">
+                <span class="badge badge-secondary">Digital Design</span>
+                <span class="badge badge-secondary">Circuit Design</span>
+                <span class="badge badge-secondary">FPGA Design</span>
+                <span class="badge badge-secondary">IoT Systems</span>
+                <span class="badge badge-secondary">VHDL</span>
+              </div>
+              <div class="timeline-highlight timeline-highlight-chart3">
+                <p>
+                  Key Achievement: Enhanced student learning outcomes and
+                  hands-on experience while contributing to the development of
+                  high-level digital design projects.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="section-container contact-container">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="contact-description">
+          I'm always open to discussing new projects, creative ideas, or
+          opportunities to be part of your vision. Feel free to reach out!
+        </p>
+        <div class="grid grid-3">
+          <div class="card contact-card">
+            <div class="contact-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="icon"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"
+                />
+              </svg>
+            </div>
+            <h3>Email</h3>
+            <p>
+              <a href="mailto:sinaheidari2000@outlook.com"
+                >sinaheidari2000@outlook.com</a
+              >
+            </p>
+          </div>
+          <div class="card contact-card">
+            <div class="contact-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+                class="icon"
+              >
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                />
+              </svg>
+            </div>
+            <h3>LinkedIn</h3>
+            <p>
+              <a href="https://www.linkedin.com/in/sinaheidari2000/"
+                >sinaheidari2000</a
+              >
+            </p>
+          </div>
+          <div class="card contact-card">
+            <div class="contact-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+                class="icon"
+              >
+                <path
+                  d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+                />
+              </svg>
+            </div>
+            <h3>GitHub</h3>
+            <a href="https://github.com/HeidariSina">HeidariSina</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Languages Section -->
+    <section id="languages" class="section section-bg">
+      <div class="section-container">
+        <h2 class="section-title">Languages & Proficiency</h2>
+        <div class="grid grid-2">
+          <div class="card language-card">
+            <div class="card-content">
+              <div class="language-header">
+                <h3 class="language-title">English</h3>
+                <span>Native</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill progress-100"></div>
+              </div>
+              <p class="language-description">
+                Fluent in reading, writing, and speaking. Excellent
+                communication skills.
+              </p>
+            </div>
+          </div>
+
+          <div class="card language-card">
+            <div class="card-content">
+              <div class="language-header">
+                <h3 class="language-title">Persian</h3>
+                <span>Native</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill progress-100"></div>
+              </div>
+              <p class="language-description">
+                Fluent in reading, writing, and speaking. Excellent
+                communication skills.
+              </p>
+            </div>
+          </div>
+
+          <div class="card language-card">
+            <div class="card-content">
+              <div class="language-header">
+                <h3 class="language-title">German</h3>
+                <span>Intermediate</span>
+              </div>
+              <div class="progress-bar">
+                <div
+                  class="progress-fill progress-60 progress-fill-chart3"
+                ></div>
+              </div>
+              <p class="language-description">
+                Conversational skills with a good understanding of grammar and
+                vocabulary.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CV Download Section -->
+    <section id="cv" class="section">
+      <div class="section-container cv-container">
+        <div class="cv-card-container">
+          <div class="card cv-card">
+            <div class="card-content cv-card-content">
+              <h3 class="cv-title">Professional CV</h3>
+              <p class="cv-description">
+                Complete PDF with all experience, education, and technical
+                skills
+              </p>
+              <a
+                href="./attachments/SinaHeidari_CV.pdf"
+                download
+                class="btn-primary cv-download-btn"
+              >
+                Download CV
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-bottom">
+          <p>&copy; 2022 Sina Heidari. All rights reserved.</p>
+          <p>Designed and built with care.</p>
+        </div>
+      </div>
+    </footer>
   </body>
-  <script>
-      data = {
-        pl: [
-          {title: "C/C++",url: "https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg",},
-          {title: "C#",url: "https://upload.wikimedia.org/wikipedia/commons/0/0d/C_Sharp_wordmark.svg",},
-          {title: "Java Script",url: "https://upload.wikimedia.org/wikipedia/commons/9/99/Unofficial_JavaScript_logo_2.svg",},
-          {title: "Type Script",url: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg",},
-          {title: "Python",url: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg",},
-          {title: "Java", url: "https://www.vectorlogo.zone/logos/java/java-icon.svg",},
-          {title: "Dart & Flutter",url: "https://raw.githubusercontent.com/dnfield/flutter_svg/7d374d7107561cbd906d7c0ca26fef02cc01e7c8/example/assets/flutter_logo.svg?sanitize=true",},
-          {title: "GO", url: "https://go.dev/blog/go-brand/Go-Logo/SVG/Go-Logo_Blue.svg",},
-          {title: "Bash Script",url: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Bash_Logo_Colored.svg",},
-          {title: "SQL",url: "Photo/sql.svg",},
-          {title: "PHP",url: "https://upload.wikimedia.org/wikipedia/commons/2/27/PHP-logo.svg",},
-          {title: "HTML",url: "https://upload.wikimedia.org/wikipedia/commons/8/82/Devicon-html5-plain.svg",},
-          {title: "CSS", url: "https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg",},
-          {title: "VHDL", url: "Photo/VHDL.svg",},
-          {title: "ARM Assembly",url: "https://upload.wikimedia.org/wikipedia/commons/6/60/ARM_logo.svg",},
-        ],
-        jl: [
-          {title: "React",url: "https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg",},
-          { title: "Redux",url: "https://raw.githubusercontent.com/reduxjs/redux/ca9463dd692ddcf85073bca921fd05f970bba6cf/logo/logo.svg",},
-          {title: "NextJs",url: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Nextjs-logo.svg",},
-          {title: "jQuary",url: "https://upload.wikimedia.org/wikipedia/commons/8/81/JQuery_logo_text.svg",},
-          {title: "STRApi",url: "Photo/strapi-2.svg",},
-          {title:"GraphQL" , url :"https://upload.wikimedia.org/wikipedia/commons/1/17/GraphQL_Logo.svg"},
-          {title: "Vue",url: "https://upload.wikimedia.org/wikipedia/commons/9/95/Vue.js_Logo_2.svg",},
-          {title: "SASS",url: "https://upload.wikimedia.org/wikipedia/commons/9/96/Sass_Logo_Color.svg",},
-          {title: "ChartJs", url:"Photo/chartjs.svg"},
-          {title: "React Native",url: "https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg",},
-          {title: "Expo JS",url: "https://pagepro.co/static/img/expo-4f8e255836.svg",},
-          {title: "Electron" , url :"https://upload.wikimedia.org/wikipedia/commons/9/91/Electron_Software_Framework_Logo.svg"},
-          {title: "Express JS", url: "https://www.vectorlogo.zone/logos/expressjs/expressjs-icon.svg",},
-          {title: "Flask",url: "https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg",},
-          {title: "QT",url: "https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg",},
-        ],
-        ap: [
-          {title: "illustrator",url: "https://upload.wikimedia.org/wikipedia/commons/f/fb/Adobe_Illustrator_CC_icon.svg",},
-          {title: "Premiere Pro",url: "https://upload.wikimedia.org/wikipedia/commons/4/40/Adobe_Premiere_Pro_CC_icon.svg",},
-          {title: "After Effect",url: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Adobe_After_Effects_CC_icon.svg",},
-          {title: "Photoshop",url: "https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg",},
-          {title: "XD", url: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Adobe_XD_CC_icon.svg",},
-          {title: "inDesign", url: "https://upload.wikimedia.org/wikipedia/commons/4/48/Adobe_InDesign_CC_icon.svg",},
-          {title: "Audition",url: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Adobe_Audition_CC_icon_%282020%29.svg",},
-        ],
-        tool :
-          [
-           {title: "NodeJs",url: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Node.js_logo.svg",},
-            {title: "Git",url: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Git_icon.svg",},
-            {title: "Kali Linux",url: "Photo/kali.svg",},
-            {title: "Android Studio",url: "https://upload.wikimedia.org/wikipedia/commons/9/95/Android_Studio_Icon_3.6.svg",},
-            {title: "Docker",url: "Photo/docker.png",},
-            {title: "VS Code",url: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg",},
-            {title: "PGAdmin",url: "https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg",},
-            {title: "My SQL",url: "Photo/Mysql.svg",},
-            {title: "Postman",url: "Photo/postman.svg",},
-            {title: "Unreal Engine",url: "https://upload.wikimedia.org/wikipedia/commons/d/da/Unreal_Engine_Logo.svg",},
-            {title: "Unity",url: "Photo/unity.svg",},
-            {title: "Figma",url: "https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg",},
-            {title: "QT Designer",url: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Qt_logo_2013.svg",},
-          ],
-
-        pro:[
-            {title:"Charkhoone" , text:"FullStack developing of Tehran's Stock Market and Cryptocurrency's market that hosted on Charkhoone's new website "},
-            {title:"Ai with STM" , text:"using Artificial Intelligence of STM to process the incoming data (image) and give us the result"},
-            {title:"Smart Farming", text:"design a complete pack for have a smart farm, sending and receive data from website and send it to Raspberry pi as a server and Microprocessor to process it. we can use the reverse path from Matlab to website to made a threshold for our resources"},
-            {title:"CPU Design" , text:"using VHDL for Design medium CPU with UART, RAM, ROM, CORDIC section ,Timer and Sensor/IO section and using Python for it's Assembeler"},
-            {title:"Managment App" , text:"an desktop app that helps you manage your company's employees and tasks, this app is devepoled by Python lanuage and QT5 framework"},
-            {title:"NLP" , text:"Emoji Detection on Tweet Eval Database Using sklearn Library"},
-          ],
-        toyp:[
-            {title:"Simple Websites", text:"making simple and toy websites like weather forecast Website ,supermarket website , blackboard website , games like Maze, Shootout and...."},
-            {title:"Clone Websites", text:"using React for making clones of Whatsapp, Discord and Youtube"},
-            {title:"Phone App", text:" money counter app , food recipes app and historical places information app"},
-            {title:"PC's Games", text:"guessing word game and the Spaceship game"},
-            {title:"Simple DataBases", text:"using PostgreSQL for making supermarket's database and social media's database"},
-            {title:"Design Electrical Circuit", text:"desined a +100db gained circuit"},
-            {title:"VHDL Projects", text:"projects like Fulladder, Arithmetic Logic Unit(ALU), BCD transformer, Traffic Lights"},
-            {title:"VLSI Projects", text:"designing 4-Bit fulladder with Propagate Path, Asynchronous Registers and RTL Circuit with 180nm Technology"},
-          ]
-      };
-  function makecard(bace, prob) {
-    var div = document.createElement("div");
-    div.className = "card";
-    bace.appendChild(div);
-    var img = document.createElement("img");
-    img.className = "title_logo";
-    img.src = prob.url;
-    img.alt = prob.title;
-    div.appendChild(img);
-
-    var h3 = document.createElement("h3");
-    h3.innerText = prob.title;
-    h3.className = "head3";
-    div.appendChild(h3);
-  }
-  function Scrollbar(prob) {
-    let isDown = false;
-    let startX;
-    let scrollLeft;
-
-    prob.addEventListener("mousedown", (e) => {
-      isDown = true;
-      prob.classList.add("active");
-      startX = e.pageX - prob.offsetLeft;
-      scrollLeft = prob.scrollLeft;
-    });
-    prob.addEventListener("mouseleave", () => {
-      isDown = false;
-      prob.classList.remove("active");
-    });
-    prob.addEventListener("mouseup", () => {
-      isDown = false;
-      prob.classList.remove("active");
-    });
-    prob.addEventListener("mousemove", (e) => {
-      if (!isDown) return;
-      e.preventDefault();
-      const x = e.pageX - prob.offsetLeft;
-      const walk = (x - startX) * 3;
-      prob.scrollLeft = scrollLeft - walk;
-    });
-  }
-  function textReplace (prob , e){
-    var li = document.createElement("li");
-    var h3 = document.createElement("h3");
-    h3.className ="pro_h3";
-    h3.innerHTML = e.title;
-    li.appendChild(h3);
-
-    var p = document.createElement("p");
-    p.innerHTML = e.text;
-    p.className = "pro_p";
-    li.appendChild(p);
-    prob.appendChild(li);
-  }
-
-  data.pro.map((e) => textReplace(document.querySelector("#proj"), e));
-  data.toyp.map((e) => textReplace(document.querySelector("#toyproj"), e))
-  pl = document.querySelector("#PL");
-  data.pl.map((e) => makecard(pl, e));
-  Scrollbar(pl);
-
-  jl = document.querySelector("#JL");
-  data.jl.map((e) => makecard(jl, e));
-  Scrollbar(jl);
-
-  tool = document.querySelector("#TL");
-  data.tool.map((e) => makecard(tool, e));
-  Scrollbar(tool);
-
-  ap = document.querySelector("#AP");
-  data.ap.map((e) => makecard(ap, e));
-  Scrollbar(ap);
-  </script>
 </html>
