@@ -883,6 +883,302 @@
           flex-direction: column;
         }
       }
+      /* ===== Theme: space-grade navy & cyan (matches banner) ===== */
+      :root {
+        --background: #070c1a;
+        --foreground: #e8eef9;
+        --card: #0b1529;
+        --card-foreground: #e8eef9;
+        --primary: #38d6f5;
+        --primary-foreground: #04111c;
+        --secondary: #12203a;
+        --secondary-foreground: #b9c7de;
+        --muted: #16233d;
+        --muted-foreground: #8d9bb4;
+        --accent: #3b82f6;
+        --accent-foreground: #e8eef9;
+        --border: #1a2945;
+        --chart-3: #34d399;
+        --chart-4: #3b82f6;
+        --radius: 0.75rem;
+        --glow: 0 0 0 1px color-mix(in srgb, var(--primary) 45%, transparent),
+          0 10px 30px -12px color-mix(in srgb, var(--primary) 45%, transparent);
+        --mono: ui-monospace, "Cascadia Code", Consolas, "SF Mono", Menlo, monospace;
+      }
+
+      body {
+        background-color: var(--background);
+        background-image:
+          radial-gradient(1px 1px at 12% 18%, #ffffff55 50%, transparent 51%),
+          radial-gradient(1px 1px at 68% 9%, #ffffff40 50%, transparent 51%),
+          radial-gradient(1px 1px at 84% 42%, #ffffff35 50%, transparent 51%),
+          radial-gradient(1px 1px at 33% 61%, #ffffff30 50%, transparent 51%),
+          radial-gradient(1px 1px at 52% 83%, #ffffff40 50%, transparent 51%),
+          radial-gradient(1px 1px at 91% 76%, #ffffff30 50%, transparent 51%),
+          radial-gradient(1px 1px at 6% 88%, #ffffff35 50%, transparent 51%),
+          radial-gradient(60rem 40rem at 100% 0%, #0d2a5a55, transparent 60%),
+          radial-gradient(50rem 35rem at 0% 100%, #0a3a5a40, transparent 60%);
+        background-size: 420px 420px, 420px 420px, 420px 420px, 420px 420px,
+          420px 420px, 420px 420px, 420px 420px, 100% 100%, 100% 100%;
+        background-attachment: fixed;
+      }
+
+      ::selection {
+        background: color-mix(in srgb, var(--primary) 35%, transparent);
+      }
+
+      .section-bg {
+        background-color: color-mix(in srgb, var(--card) 45%, transparent);
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+      }
+
+      /* Section titles: mono eyebrow + gradient underline */
+      .section-title {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.35rem;
+      }
+
+      .section-title::before {
+        content: attr(data-num);
+        font-family: var(--mono);
+        font-size: 0.8rem;
+        font-weight: 500;
+        letter-spacing: 0.2em;
+        color: var(--primary);
+      }
+
+      .section-title::after {
+        content: "";
+        width: 3.5rem;
+        height: 3px;
+        margin-top: 0.6rem;
+        border-radius: 3px;
+        background: linear-gradient(90deg, var(--primary), var(--accent));
+      }
+
+      /* Mono details */
+      .nav-logo,
+      .timeline-date,
+      .role-date {
+        font-family: var(--mono);
+      }
+
+      .nav-logo span {
+        color: var(--primary);
+      }
+
+      .navigation {
+        background-color: color-mix(in srgb, var(--background) 75%, transparent);
+        transition: box-shadow 0.2s;
+      }
+
+      .navigation.scrolled {
+        box-shadow: 0 8px 24px -16px #000;
+      }
+
+      .nav-link {
+        position: relative;
+        display: inline-block;
+        padding: 0.4rem 0;
+      }
+
+      .nav-link.active {
+        color: var(--primary);
+      }
+
+      .nav-link.active::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0.1rem;
+        height: 2px;
+        border-radius: 2px;
+        background: var(--primary);
+      }
+
+      /* Cards */
+      .card,
+      .timeline-card,
+      .language-card {
+        background-color: color-mix(in srgb, var(--card) 85%, transparent);
+        border-color: var(--border);
+        transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-2px);
+        border-color: color-mix(in srgb, var(--primary) 40%, var(--border));
+        box-shadow: var(--glow);
+      }
+
+      .hero-banner {
+        box-shadow: 0 20px 50px -25px #1d5fb0;
+      }
+
+      /* Buttons */
+      .btn-primary {
+        background: linear-gradient(135deg, var(--primary), #2bb0e8);
+        color: var(--primary-foreground);
+        font-weight: 600;
+        box-shadow: 0 8px 24px -10px color-mix(in srgb, var(--primary) 70%, transparent);
+        transition: transform 0.2s, box-shadow 0.2s;
+      }
+
+      .btn-primary:hover {
+        color: var(--primary-foreground);
+        transform: translateY(-1px);
+        box-shadow: 0 12px 28px -10px color-mix(in srgb, var(--primary) 85%, transparent);
+      }
+
+      .btn-secondary:hover {
+        background-color: color-mix(in srgb, var(--primary) 12%, transparent);
+        border-color: var(--primary);
+        color: var(--foreground);
+      }
+
+      /* Badges as cyan-tinted chips */
+      .badge {
+        border-radius: 999px;
+        padding: 0.25rem 0.7rem;
+      }
+
+      .badge-secondary,
+      .badge-outline {
+        background-color: color-mix(in srgb, var(--primary) 8%, transparent);
+        border: 1px solid color-mix(in srgb, var(--primary) 22%, transparent);
+        color: #bfeaf7;
+      }
+
+      .badge-present {
+        border: 1px solid color-mix(in srgb, var(--chart-3) 40%, transparent);
+      }
+
+      /* Experience: timeline inside each company card */
+      .company-head {
+        padding-bottom: 1rem;
+        margin-bottom: 1.25rem;
+        border-bottom: 1px dashed var(--border);
+      }
+
+      .role {
+        position: relative;
+        padding-left: 1.75rem;
+      }
+
+      .role::before {
+        content: "";
+        position: absolute;
+        left: 0.3rem;
+        top: 0.45rem;
+        width: 0.65rem;
+        height: 0.65rem;
+        border-radius: 50%;
+        background: var(--background);
+        border: 2px solid var(--primary);
+        box-shadow: 0 0 10px color-mix(in srgb, var(--primary) 60%, transparent);
+      }
+
+      .role:not(:last-child)::after {
+        content: "";
+        position: absolute;
+        left: calc(0.3rem + 0.325rem - 1px);
+        top: 1.35rem;
+        bottom: -1.5rem;
+        width: 2px;
+        background: linear-gradient(var(--primary), color-mix(in srgb, var(--primary) 10%, transparent));
+        opacity: 0.5;
+      }
+
+      .role + .role {
+        border-top: none;
+        padding-top: 0;
+      }
+
+      /* Focus area icons */
+      .focus-icon {
+        width: 2.5rem;
+        height: 2.5rem;
+        border-radius: 0.6rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1rem;
+        color: var(--primary);
+        background: color-mix(in srgb, var(--primary) 10%, transparent);
+        border: 1px solid color-mix(in srgb, var(--primary) 25%, transparent);
+      }
+
+      .focus-icon svg {
+        width: 1.35rem;
+        height: 1.35rem;
+      }
+
+      .quote {
+        border-left: 3px solid var(--primary);
+        max-width: 44rem;
+        margin: 2.5rem auto 0;
+        padding: 0.25rem 0 0.25rem 1.25rem;
+        text-align: left;
+        color: var(--secondary-foreground);
+      }
+
+      .contact-icon {
+        background: color-mix(in srgb, var(--primary) 10%, transparent);
+        border: 1px solid color-mix(in srgb, var(--primary) 25%, transparent);
+      }
+
+      .progress-fill {
+        background: linear-gradient(90deg, var(--accent), var(--primary));
+      }
+
+      .progress-fill-chart3 {
+        background: linear-gradient(90deg, #10b981, var(--chart-3));
+      }
+
+      .timeline-logo {
+        background: #fff;
+        padding: 0.4rem;
+      }
+
+      .timeline-logo img {
+        object-fit: contain;
+      }
+
+      .cert-list li {
+        border-left-color: var(--primary);
+      }
+
+      /* Scroll reveal */
+      .reveal {
+        opacity: 0;
+        transform: translateY(16px);
+        transition: opacity 0.6s ease, transform 0.6s ease;
+      }
+
+      .reveal.visible {
+        opacity: 1;
+        transform: none;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        .reveal {
+          opacity: 1;
+          transform: none;
+          transition: none;
+        }
+        .card,
+        .card:hover {
+          transition: none;
+          transform: none;
+        }
+      }
     </style>
     <script>
       (function () {
@@ -899,7 +1195,7 @@
     <nav class="navigation">
       <div class="nav-container">
         <div class="nav-flex">
-          <a href="#" class="nav-logo">Sina Heidari</a>
+          <a href="#" class="nav-logo">Sina<span>.</span>Heidari</a>
           <div class="nav-right">
             <ul class="nav-menu">
               <li><a href="#about" class="nav-link"><span lang="en">About</span><span lang="de">Über mich</span></a></li>
@@ -969,9 +1265,10 @@
     <!-- Focus Areas -->
     <section id="focus" class="section section-bg">
       <div class="section-container">
-        <h2 class="section-title"><span lang="en">Focus Areas</span><span lang="de">Schwerpunkte</span></h2>
+        <h2 class="section-title" data-num="01"><span lang="en">Focus Areas</span><span lang="de">Schwerpunkte</span></h2>
         <div class="grid grid-2">
           <div class="card focus-card"><div class="card-content">
+            <div class="focus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg></div>
             <h3><span lang="en">Electronics &amp; PCB Design for Space</span><span lang="de">Elektronik- &amp; PCB-Design für die Raumfahrt</span></h3>
             <p>
               <span lang="en">Radiation-tolerant component selection, multilayer layout, bring-up and test.</span>
@@ -979,6 +1276,7 @@
             </p>
           </div></div>
           <div class="card focus-card"><div class="card-content">
+            <div class="focus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div>
             <h3><span lang="en">FPGA Design</span><span lang="de">FPGA-Design</span></h3>
             <p>
               <span lang="en">VHDL on Microchip PolarFire / PolarFire SoC.</span>
@@ -986,6 +1284,7 @@
             </p>
           </div></div>
           <div class="card focus-card"><div class="card-content">
+            <div class="focus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></div>
             <h3><span lang="en">Bare-Metal Firmware</span><span lang="de">Bare-Metal-Firmware</span></h3>
             <p>
               <span lang="en">Firmware for RISC-V processors running on FPGA.</span>
@@ -993,6 +1292,7 @@
             </p>
           </div></div>
           <div class="card focus-card"><div class="card-content">
+            <div class="focus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.9.4 5 2.8 5 5.8"/></svg></div>
             <h3><span lang="en">Technical Leadership</span><span lang="de">Technische Leitung</span></h3>
             <p>
               <span lang="en">Architecture, design reviews, customer interfaces, and mentoring students and junior engineers.</span>
@@ -1010,7 +1310,7 @@
     <!-- Experience Section -->
     <section id="experience" class="section">
       <div class="section-container">
-        <h2 class="section-title"><span lang="en">Work Experience</span><span lang="de">Berufserfahrung</span></h2>
+        <h2 class="section-title" data-num="02"><span lang="en">Work Experience</span><span lang="de">Berufserfahrung</span></h2>
         <div class="space-y">
           <!-- Engineering Minds Munich -->
           <div class="card timeline-card">
@@ -1187,7 +1487,7 @@
     <!-- Education Section -->
     <section id="education" class="section section-bg">
       <div class="section-container">
-        <h2 class="section-title"><span lang="en">Education</span><span lang="de">Ausbildung</span></h2>
+        <h2 class="section-title" data-num="03"><span lang="en">Education</span><span lang="de">Ausbildung</span></h2>
         <div class="space-y">
           <div class="card timeline-card">
             <div class="card-content card-content-lg">
@@ -1256,7 +1556,7 @@
     <!-- Tools Section -->
     <section id="tools" class="section">
       <div class="section-container">
-        <h2 class="section-title"><span lang="en">Skills &amp; Tools</span><span lang="de">Kenntnisse &amp; Werkzeuge</span></h2>
+        <h2 class="section-title" data-num="04"><span lang="en">Skills &amp; Tools</span><span lang="de">Kenntnisse &amp; Werkzeuge</span></h2>
         <div class="grid grid-3">
           <div class="card tools-card">
             <div class="card-content">
@@ -1314,7 +1614,7 @@
     <!-- Certifications -->
     <section id="certifications" class="section section-bg">
       <div class="section-container">
-        <h2 class="section-title"><span lang="en">Certifications</span><span lang="de">Zertifikate</span></h2>
+        <h2 class="section-title" data-num="05"><span lang="en">Certifications</span><span lang="de">Zertifikate</span></h2>
         <div class="card timeline-card">
           <div class="card-content card-content-lg">
             <ul class="cert-list">
@@ -1347,7 +1647,7 @@
     <!-- Languages Section -->
     <section id="languages" class="section">
       <div class="section-container">
-        <h2 class="section-title"><span lang="en">Languages</span><span lang="de">Sprachen</span></h2>
+        <h2 class="section-title" data-num="06"><span lang="en">Languages</span><span lang="de">Sprachen</span></h2>
         <div class="grid grid-3">
           <div class="card language-card">
             <div class="card-content">
@@ -1387,7 +1687,7 @@
     <!-- Contact Section -->
     <section id="contact" class="section section-bg">
       <div class="section-container contact-container">
-        <h2 class="section-title"><span lang="en">Contact Me</span><span lang="de">Kontakt</span></h2>
+        <h2 class="section-title" data-num="07"><span lang="en">Contact Me</span><span lang="de">Kontakt</span></h2>
         <p class="contact-description">
           <span lang="en">I'm always open to discussing new projects, ideas or opportunities. Feel free to reach out!</span>
           <span lang="de">Ich freue mich jederzeit über neue Projekte, Ideen oder Möglichkeiten. Schreiben Sie mir gerne!</span>
@@ -1454,6 +1754,35 @@
         });
         setLang(document.documentElement.lang === "de" ? "de" : "en");
         document.getElementById("year").textContent = new Date().getFullYear();
+
+        var nav = document.querySelector(".navigation");
+        function onScroll() { nav.classList.toggle("scrolled", window.scrollY > 10); }
+        window.addEventListener("scroll", onScroll, { passive: true });
+        onScroll();
+
+        if ("IntersectionObserver" in window) {
+          var revealIO = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+              if (e.isIntersecting) { e.target.classList.add("visible"); revealIO.unobserve(e.target); }
+            });
+          }, { threshold: 0.12 });
+          document.querySelectorAll(".section .card, .section-title, .quote").forEach(function (el) {
+            if (el.closest(".hero")) return;
+            el.classList.add("reveal");
+            revealIO.observe(el);
+          });
+
+          var links = {};
+          document.querySelectorAll(".nav-link").forEach(function (a) { links[a.getAttribute("href").slice(1)] = a; });
+          var navIO = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+              if (!e.isIntersecting) return;
+              var id = e.target.id === "focus" ? "about" : e.target.id;
+              Object.keys(links).forEach(function (k) { links[k].classList.toggle("active", k === id); });
+            });
+          }, { rootMargin: "-45% 0px -50% 0px" });
+          document.querySelectorAll("section[id]").forEach(function (sec) { navIO.observe(sec); });
+        }
       })();
     </script>
   </body>
