@@ -3,7 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sina Heidari - Electronic Engineer</title>
+    <title>Sina Heidari – Tech Lead, Space-Grade Electronics</title>
+    <meta name="description" content="Sina Heidari – Tech Lead for space-grade electronics in Munich: PCB design, FPGA (VHDL), PolarFire SoC and RISC-V firmware." />
+    <meta property="og:title" content="Sina Heidari – Tech Lead, Space-Grade Electronics" />
+    <meta property="og:description" content="PCB design, FPGA (VHDL), PolarFire SoC and RISC-V firmware for space hardware." />
+    <meta property="og:image" content="./images/sina-profile.jpg" />
+    <link rel="alternate" hreflang="en" href="?lang=en" />
+    <link rel="alternate" hreflang="de" href="?lang=de" />
     <style>
       :root {
         /* Theme variables */
@@ -23,6 +29,11 @@
         --chart-3: oklch(0.7 0.18 160);
         --chart-4: oklch(0.6 0.14 220);
         --radius: 0.5rem;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 5rem;
       }
 
       * {
@@ -91,10 +102,17 @@
       }
 
       .nav-menu {
-        display: none;
+        display: flex;
         align-items: center;
-        gap: 2rem;
+        gap: 1.25rem;
         list-style: none;
+        overflow-x: auto;
+        white-space: nowrap;
+        scrollbar-width: none;
+      }
+
+      .nav-flex {
+        gap: 1.5rem;
       }
 
       .nav-link {
@@ -110,7 +128,13 @@
 
       @media (min-width: 768px) {
         .nav-menu {
-          display: flex;
+          gap: 2rem;
+        }
+      }
+
+      @media (max-width: 640px) {
+        .nav-logo {
+          display: none;
         }
       }
 
@@ -557,45 +581,6 @@
         font-size: 0.875rem;
         color: var(--muted-foreground);
       }
-      /* CV Download Section */
-      .cv-container {
-        max-width: 896px;
-        margin: 0 auto;
-        text-align: center;
-      }
-
-      .cv-card-container {
-        max-width: 28rem;
-        margin: 0 auto;
-      }
-
-      .cv-card {
-        text-align: center;
-      }
-
-      .cv-card-content {
-        padding: 1.5rem;
-        text-align: center;
-      }
-
-      .cv-title {
-        font-size: 1.125rem;
-        font-weight: 600;
-        color: var(--foreground);
-        margin-bottom: 1rem;
-      }
-
-      .cv-description {
-        font-size: 0.875rem;
-        color: var(--muted-foreground);
-        margin-bottom: 1.5rem;
-        line-height: 1.6;
-      }
-
-      .cv-download-btn {
-        display: inline-block;
-      }
-
       /* Footer */
       .footer {
         background-color: var(--background);
@@ -632,7 +617,188 @@
       .space-y > * + * {
         margin-top: 2rem;
       }
+      /* Language switching: both languages live in the page, CSS shows one */
+      :root[lang="en"] body [lang="de"],
+      :root[lang="de"] body [lang="en"] {
+        display: none !important;
+      }
+
+      .lang-toggle {
+        display: inline-flex;
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        overflow: hidden;
+        flex-shrink: 0;
+      }
+
+      .lang-toggle button {
+        background: transparent;
+        color: var(--muted-foreground);
+        border: none;
+        padding: 0.25rem 0.6rem;
+        font: inherit;
+        font-size: 0.8rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      .lang-toggle button[aria-pressed="true"] {
+        background-color: var(--primary);
+        color: var(--primary-foreground);
+      }
+
+      .nav-right {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 1.25rem;
+        flex: 1 1 auto;
+        min-width: 0;
+      }
+
+      .nav-menu {
+        flex: 0 1 auto;
+        min-width: 0;
+      }
+
+      .hero-title {
+        hyphens: manual;
+      }
+
+      @media (max-width: 480px) {
+        .hero-title {
+          font-size: 1.9rem;
+        }
+      }
+
+      .timeline-date {
+        white-space: nowrap;
+      }
+
+      @media (min-width: 1024px) {
+        .hero-buttons {
+          justify-content: flex-start;
+        }
+      }
+
+      .hero-subtitle {
+        color: var(--primary);
+        font-weight: 500;
+        font-size: 1.125rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .hero-location {
+        color: var(--muted-foreground);
+        font-size: 0.95rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .hero-title {
+        font-size: 2.25rem;
+      }
+
+      @media (min-width: 1024px) {
+        .hero-title {
+          font-size: 3rem;
+        }
+      }
+
+      .focus-card h3 {
+        font-size: 1.05rem;
+        font-weight: 600;
+        color: var(--foreground);
+        margin-bottom: 0.5rem;
+      }
+
+      .focus-card p {
+        color: var(--muted-foreground);
+        font-size: 0.95rem;
+      }
+
+      .quote {
+        text-align: center;
+        color: var(--muted-foreground);
+        font-style: italic;
+        margin-top: 2.5rem;
+        font-size: 1.1rem;
+      }
+
+      .role + .role {
+        margin-top: 1.5rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--border);
+      }
+
+      .role-title {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: var(--foreground);
+        margin-bottom: 0.25rem;
+      }
+
+      .role-date {
+        color: var(--muted-foreground);
+        font-family: "Courier New", monospace;
+        font-size: 0.9rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .company-head {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 1.5rem;
+      }
+
+      .company-name {
+        font-size: 1.35rem;
+        font-weight: 700;
+        color: var(--foreground);
+      }
+
+      .company-meta {
+        color: var(--muted-foreground);
+        font-size: 0.95rem;
+      }
+
+      .badge-present {
+        background-color: color-mix(in srgb, var(--chart-3) 20%, transparent);
+        color: var(--chart-3);
+        margin-left: 0.5rem;
+        vertical-align: middle;
+      }
+
+      .cert-list {
+        list-style: none;
+        display: grid;
+        gap: 1rem;
+      }
+
+      .cert-list li {
+        border-left: 2px solid var(--primary);
+        padding-left: 1rem;
+      }
+
+      .cert-list strong {
+        color: var(--foreground);
+        font-weight: 600;
+        display: block;
+      }
+
+      .cert-list span.cert-meta {
+        color: var(--muted-foreground);
+        font-size: 0.9rem;
+      }
     </style>
+    <script>
+      (function () {
+        var p = new URLSearchParams(location.search).get("lang");
+        var saved = null;
+        try { saved = localStorage.getItem("lang"); } catch (e) {}
+        var lang = p || saved || ((navigator.language || "en").toLowerCase().indexOf("de") === 0 ? "de" : "en");
+        document.documentElement.lang = lang === "de" ? "de" : "en";
+      })();
+    </script>
   </head>
   <body>
     <!-- Navigation -->
@@ -640,14 +806,20 @@
       <div class="nav-container">
         <div class="nav-flex">
           <a href="#" class="nav-logo">Sina Heidari</a>
-          <ul class="nav-menu">
-            <li><a href="#about" class="nav-link">About</a></li>
-            <li><a href="#education" class="nav-link">Education</a></li>
-            <li><a href="#tools" class="nav-link">Tools</a></li>
-            <li><a href="#working" class="nav-link">Working</a></li>
-            <li><a href="#contact" class="nav-link">Contact</a></li>
-            <li><a href="#languages" class="nav-link">Languages</a></li>
-          </ul>
+          <div class="nav-right">
+            <ul class="nav-menu">
+              <li><a href="#about" class="nav-link"><span lang="en">About</span><span lang="de">Über mich</span></a></li>
+              <li><a href="#experience" class="nav-link"><span lang="en">Experience</span><span lang="de">Erfahrung</span></a></li>
+              <li><a href="#education" class="nav-link"><span lang="en">Education</span><span lang="de">Ausbildung</span></a></li>
+              <li><a href="#tools" class="nav-link"><span lang="en">Skills</span><span lang="de">Kenntnisse</span></a></li>
+              <li><a href="#languages" class="nav-link"><span lang="en">Languages</span><span lang="de">Sprachen</span></a></li>
+              <li><a href="#contact" class="nav-link"><span lang="en">Contact</span><span lang="de">Kontakt</span></a></li>
+            </ul>
+            <div class="lang-toggle" role="group" aria-label="Language / Sprache">
+              <button type="button" data-lang="en">EN</button>
+              <button type="button" data-lang="de">DE</button>
+            </div>
+          </div>
         </div>
       </div>
     </nav>
@@ -657,25 +829,253 @@
       <div class="hero-container">
         <div class="hero-content">
           <div class="hero-text">
-            <h1 class="hero-title">Electronics Engineer</h1>
+            <h1 class="hero-title">
+              <span lang="en">Tech Lead – Space-Grade Electronics</span>
+              <span lang="de">Tech Lead – Raumfahrt&shy;elektronik</span>
+            </h1>
+            <p class="hero-subtitle">
+              Engineering Minds Munich · PCB Design · FPGA (VHDL) · Firmware ·
+              PolarFire SoC · RISC-V
+            </p>
             <p class="hero-description">
-              Passionate about creating innovative electronic systems that
-              seamlessly connect hardware and software. My expertise lies in
-              circuit and PCB design, FPGA and microcontroller development, and
-              IoT solutions — delivering efficient, reliable, and future-ready
-              technologies.
+              <span lang="en">
+                I lead the electronics development for space-grade hardware at
+                Engineering Minds Munich – from system architecture and PCB
+                design to FPGA logic and the firmware running on it. My team and
+                I take systems from concept to qualified hardware, working
+                closely with partners such as DLR and ESA.
+              </span>
+              <span lang="de">
+                Ich leite die Elektronikentwicklung für raumfahrttaugliche
+                Hardware bei Engineering Minds Munich – von der
+                Systemarchitektur und dem PCB-Design bis zur FPGA-Logik und der
+                Firmware, die darauf läuft. Mit meinem Team bringe ich Systeme
+                vom Konzept bis zur qualifizierten Hardware und arbeite dabei eng
+                mit Partnern wie dem DLR und der ESA zusammen.
+              </span>
+            </p>
+            <p class="hero-location">
+              <span lang="en">Munich, Germany</span><span lang="de">München, Deutschland</span>
             </p>
             <div class="hero-buttons">
-              <a href="#working" class="btn-primary">View My Work</a>
-              <a href="#contact" class="btn-secondary">Get In Touch</a>
+              <a href="#experience" class="btn-primary"><span lang="en">View My Work</span><span lang="de">Meine Erfahrung</span></a>
+              <a href="#contact" class="btn-secondary"><span lang="en">Get In Touch</span><span lang="de">Kontakt aufnehmen</span></a>
             </div>
           </div>
           <div class="hero-image">
             <div class="profile-image">
-              <img
-                src="./images/sina2.JPG"
-                alt="Sina Heidari - Electronic Engineer"
-              />
+              <img src="./images/sina-profile.jpg" alt="Sina Heidari" width="800" height="800" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Focus Areas -->
+    <section id="focus" class="section section-bg">
+      <div class="section-container">
+        <h2 class="section-title"><span lang="en">Focus Areas</span><span lang="de">Schwerpunkte</span></h2>
+        <div class="grid grid-2">
+          <div class="card focus-card"><div class="card-content">
+            <h3><span lang="en">Electronics &amp; PCB Design for Space</span><span lang="de">Elektronik- &amp; PCB-Design für die Raumfahrt</span></h3>
+            <p>
+              <span lang="en">Radiation-tolerant component selection, multilayer layout, bring-up and test.</span>
+              <span lang="de">Auswahl strahlungstoleranter Bauteile, Multilayer-Layout, Inbetriebnahme und Test.</span>
+            </p>
+          </div></div>
+          <div class="card focus-card"><div class="card-content">
+            <h3><span lang="en">FPGA Design</span><span lang="de">FPGA-Design</span></h3>
+            <p>
+              <span lang="en">VHDL on Microchip PolarFire / PolarFire SoC.</span>
+              <span lang="de">VHDL auf Microchip PolarFire / PolarFire SoC.</span>
+            </p>
+          </div></div>
+          <div class="card focus-card"><div class="card-content">
+            <h3><span lang="en">Bare-Metal Firmware</span><span lang="de">Bare-Metal-Firmware</span></h3>
+            <p>
+              <span lang="en">Firmware for RISC-V processors running on FPGA.</span>
+              <span lang="de">Firmware für RISC-V-Prozessoren auf dem FPGA.</span>
+            </p>
+          </div></div>
+          <div class="card focus-card"><div class="card-content">
+            <h3><span lang="en">Technical Leadership</span><span lang="de">Technische Leitung</span></h3>
+            <p>
+              <span lang="en">Architecture, design reviews, customer interfaces, and mentoring students and junior engineers.</span>
+              <span lang="de">Architektur, Design-Reviews, Kundenschnittstellen sowie Betreuung von Studierenden und Junior-Ingenieuren.</span>
+            </p>
+          </div></div>
+        </div>
+        <p class="quote">
+          <span lang="en">“I care about hardware that has to work the first time, because in orbit there is no second chance.”</span>
+          <span lang="de">„Mir ist Hardware wichtig, die beim ersten Mal funktioniert – denn im Orbit gibt es keine zweite Chance.“</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+      <div class="section-container">
+        <h2 class="section-title"><span lang="en">Work Experience</span><span lang="de">Berufserfahrung</span></h2>
+        <div class="space-y">
+          <!-- Engineering Minds Munich -->
+          <div class="card timeline-card">
+            <div class="card-content card-content-lg">
+              <div class="company-head">
+                <span class="company-name">Engineering Minds Munich</span>
+                <span class="company-meta">
+                  <span lang="en">Full-time · Munich, Germany · On-site</span>
+                  <span lang="de">Vollzeit · München · Vor Ort</span>
+                </span>
+              </div>
+              <div class="role">
+                <h3 class="role-title">
+                  <span lang="en">System Engineer</span><span lang="de">Systemingenieur</span>
+                  <span class="badge badge-present"><span lang="en">Present</span><span lang="de">Aktuell</span></span>
+                </h3>
+                <p class="role-date"><span lang="en">May 2026 – Present</span><span lang="de">Mai 2026 – heute</span></p>
+                <p class="timeline-description">
+                  <span lang="en">Ensuring that requirements, architecture and interfaces fit together from mission level down to board and FPGA level.</span>
+                  <span lang="de">Sicherstellen, dass Anforderungen, Architektur und Schnittstellen von der Missionsebene bis hinunter zur Platinen- und FPGA-Ebene zusammenpassen.</span>
+                </p>
+                <div class="badge-container" style="margin-top: 0.75rem">
+                  <span class="badge badge-secondary">Space Electronics</span>
+                  <span class="badge badge-secondary">System on a Chip (SoC)</span>
+                  <span class="badge badge-secondary">RISC-V</span>
+                  <span class="badge badge-secondary">Analog Circuit Design</span>
+                </div>
+              </div>
+              <div class="role">
+                <h3 class="role-title">
+                  <span lang="en">FPGA and Electronics Development</span><span lang="de">FPGA- und Elektronikentwicklung</span>
+                  <span class="badge badge-present"><span lang="en">Present</span><span lang="de">Aktuell</span></span>
+                </h3>
+                <p class="role-date"><span lang="en">Apr 2026 – Present</span><span lang="de">Apr. 2026 – heute</span></p>
+                <p class="timeline-description">
+                  <span lang="en">Responsible for the technical direction of hardware, FPGA and firmware development from concept to qualified hardware.</span>
+                  <span lang="de">Verantwortlich für die technische Leitung der Hardware-, FPGA- und Firmwareentwicklung vom Konzept bis zur qualifizierten Hardware.</span>
+                </p>
+                <div class="badge-container" style="margin-top: 0.75rem">
+                  <span class="badge badge-secondary">Altium Designer</span>
+                  <span class="badge badge-secondary">VHDL</span>
+                  <span class="badge badge-secondary">Embedded Systems</span>
+                  <span class="badge badge-secondary">PCB Design</span>
+                  <span class="badge badge-secondary">Microchip PolarFire</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Universität Siegen -->
+          <div class="card timeline-card">
+            <div class="card-content card-content-lg">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-title"><span lang="en">Research Assistant</span><span lang="de">Wissenschaftliche Hilfskraft</span></h3>
+                  <p class="timeline-company">Universität Siegen</p>
+                  <p class="timeline-description">
+                    <span lang="en">
+                      Worked on LiDAR systems to improve both hardware and
+                      software, increasing overall precision and reliability.
+                      Diagnosed and resolved system bottlenecks to ensure
+                      stable, high-performance operation, and optimized projects
+                      at the university's high-frequency chair.
+                    </span>
+                    <span lang="de">
+                      Arbeit an LiDAR-Systemen zur Verbesserung von Hardware und
+                      Software mit dem Ziel höherer Präzision und
+                      Zuverlässigkeit. Analyse und Behebung von Engpässen für
+                      einen stabilen, leistungsfähigen Betrieb sowie
+                      Optimierung von Projekten am Lehrstuhl für
+                      Hochfrequenztechnik.
+                    </span>
+                  </p>
+                </div>
+                <div class="timeline-date"><span lang="en">Jul 2025 – Jan 2026</span><span lang="de">Juli 2025 – Jan. 2026</span></div>
+              </div>
+              <div class="badge-container">
+                <span class="badge badge-secondary">LiDAR</span>
+                <span class="badge badge-secondary">FPGA</span>
+                <span class="badge badge-secondary">Analog Circuit Design</span>
+                <span class="badge badge-secondary">High-Frequency Hardware</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- H&B -->
+          <div class="card timeline-card">
+            <div class="card-content card-content-lg">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-title">
+                    <span lang="en">Senior Software Developer &amp; System Administrator</span>
+                    <span lang="de">Senior Softwareentwickler &amp; Systemadministrator</span>
+                  </h3>
+                  <p class="timeline-company">H&amp;B Software Studios</p>
+                  <p class="timeline-description">
+                    <span lang="en">
+                      Developed and maintained business-critical software in
+                      JavaScript and Python while administering the company's
+                      servers and network, managing IT security and keeping
+                      systems running reliably.
+                    </span>
+                    <span lang="de">
+                      Entwicklung und Pflege geschäftskritischer Software in
+                      JavaScript und Python sowie Administration der Server und
+                      des Netzwerks, inklusive IT-Sicherheit und zuverlässigem
+                      Systembetrieb.
+                    </span>
+                  </p>
+                </div>
+                <div class="timeline-date"><span lang="en">Feb 2024 – Mar 2026</span><span lang="de">Feb. 2024 – März 2026</span></div>
+              </div>
+              <div class="badge-container">
+                <span class="badge badge-secondary">JavaScript</span>
+                <span class="badge badge-secondary">Python</span>
+                <span class="badge badge-secondary">Server &amp; Network Management</span>
+                <span class="badge badge-secondary">IT Security</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- AUT -->
+          <div class="card timeline-card">
+            <div class="card-content card-content-lg">
+              <div class="company-head">
+                <span class="company-name">Amirkabir University of Technology</span>
+                <span class="company-meta">Tehran Polytechnic</span>
+              </div>
+              <div class="role">
+                <h3 class="role-title"><span lang="en">Teaching Assistant – Computer Architecture</span><span lang="de">Tutor – Rechnerarchitektur</span></h3>
+                <p class="role-date"><span lang="en">Oct 2022 – Jun 2023</span><span lang="de">Okt. 2022 – Juni 2023</span></p>
+              </div>
+              <div class="role">
+                <h3 class="role-title"><span lang="en">Teaching Assistant – Logic Circuits</span><span lang="de">Tutor – Logische Schaltungen</span></h3>
+                <p class="role-date"><span lang="en">Feb 2023 – Jun 2023</span><span lang="de">Feb. 2023 – Juni 2023</span></p>
+              </div>
+              <div class="role">
+                <h3 class="role-title"><span lang="en">Teaching Assistant – Advanced Programming</span><span lang="de">Tutor – Fortgeschrittene Programmierung</span></h3>
+                <p class="role-date"><span lang="en">Feb 2023 – Jun 2023</span><span lang="de">Feb. 2023 – Juni 2023</span></p>
+                <p class="timeline-description">
+                  <span lang="en">
+                    Supported lectures and labs for over 100 students. Designed
+                    practical exercises and digital components, including
+                    accelerators and CPU-level modules, and mentored students
+                    one-on-one in theory and coding.
+                  </span>
+                  <span lang="de">
+                    Unterstützung von Vorlesungen und Laboren für über 100
+                    Studierende. Entwicklung praktischer Übungen und digitaler
+                    Komponenten, darunter Beschleuniger und CPU-Module, sowie
+                    individuelle Betreuung in Theorie und Programmierung.
+                  </span>
+                </p>
+                <div class="badge-container" style="margin-top: 0.75rem">
+                  <span class="badge badge-secondary">FPGA</span>
+                  <span class="badge badge-secondary">Digital Design</span>
+                  <span class="badge badge-secondary">VHDL</span>
+                  <span class="badge badge-secondary">C++</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -685,36 +1085,31 @@
     <!-- Education Section -->
     <section id="education" class="section section-bg">
       <div class="section-container">
-        <h2 class="section-title">Education</h2>
+        <h2 class="section-title"><span lang="en">Education</span><span lang="de">Ausbildung</span></h2>
         <div class="space-y">
           <div class="card timeline-card">
             <div class="card-content card-content-lg">
               <div class="timeline-flex">
                 <div class="timeline-logo">
-                  <img
-                    src="./images/siegen.svg"
-                    alt="University of Siegen Logo"
-                  />
+                  <img src="./images/siegen.svg" alt="University of Siegen logo" />
                 </div>
                 <div class="timeline-content">
                   <div class="timeline-header">
                     <div>
-                      <h3 class="timeline-title">
-                        Master of Science in Electronics Design and Technology
-                      </h3>
+                      <h3 class="timeline-title">Master of Science – Electronics Design and Technology</h3>
                       <p class="timeline-company">Universität Siegen</p>
                       <p class="timeline-description">
-                        “Specialized in semiconductors, circuit design, and PCB
-                        development. Thesis: Design and Build of an Event-Based
-                        Camera Technology.”
+                        <span lang="en">Specialized in semiconductors, circuit design and PCB development. Thesis: Design and Build of an Event-Based Camera Technology.</span>
+                        <span lang="de">Schwerpunkte Halbleiter, Schaltungsdesign und PCB-Entwicklung. Masterarbeit: Entwurf und Aufbau einer ereignisbasierten Kameratechnologie.</span>
                       </p>
                     </div>
-                    <div class="timeline-date">2023 — 2025</div>
+                    <div class="timeline-date"><span lang="en">Oct 2023 – Jan 2026</span><span lang="de">Okt. 2023 – Jan. 2026</span></div>
                   </div>
                   <div class="badge-container">
+                    <span class="badge badge-secondary">Electronics</span>
+                    <span class="badge badge-secondary">PCB Design</span>
                     <span class="badge badge-secondary">Semiconductors</span>
-                    <span class="badge badge-secondary">Circuit design</span>
-                    <span class="badge badge-secondary">PCB development</span>
+                    <span class="badge badge-secondary">LTspice</span>
                   </div>
                 </div>
               </div>
@@ -725,31 +1120,28 @@
             <div class="card-content card-content-lg">
               <div class="timeline-flex">
                 <div class="timeline-logo">
-                  <img src="./images/AUT.png" alt="Stanford Logo" />
+                  <img src="./images/AUT.png" alt="Amirkabir University of Technology logo" />
                 </div>
                 <div class="timeline-content">
                   <div class="timeline-header">
                     <div>
                       <h3 class="timeline-title">
-                        Bachelor of Science in Electrical Engineering
+                        <span lang="en">Bachelor's Degree – Electrical and Electronics Engineering</span>
+                        <span lang="de">Bachelor – Elektro- und Elektroniktechnik</span>
                       </h3>
-                      <p class="timeline-company">
-                        Amir Kabir University of Technology
-                      </p>
+                      <p class="timeline-company">Amirkabir University of Technology – Tehran Polytechnic</p>
                       <p class="timeline-description">
-                        “Focused on FPGA, digital electronics, and
-                        hardware-software programming. Senior Project: Dynamic
-                        Full-Stack Development of Tehran’s Stock Market and
-                        Cryptocurrency Market.”
+                        <span lang="en">Focused on FPGA, digital electronics and hardware-software programming. Senior project: full-stack development of a dynamic platform for Tehran's stock and cryptocurrency markets.</span>
+                        <span lang="de">Schwerpunkte FPGA, Digitalelektronik und hardwarenahe Programmierung. Abschlussprojekt: Full-Stack-Entwicklung einer dynamischen Plattform für den Teheraner Aktien- und Kryptowährungsmarkt.</span>
                       </p>
                     </div>
-                    <div class="timeline-date">2018 — 2023</div>
+                    <div class="timeline-date"><span lang="en">Sep 2018 – Mar 2023</span><span lang="de">Sep. 2018 – März 2023</span></div>
                   </div>
                   <div class="badge-container">
-                    <span class="badge badge-secondary">Digital Systems</span>
+                    <span class="badge badge-secondary">Digital Circuit Design</span>
                     <span class="badge badge-secondary">FPGA</span>
+                    <span class="badge badge-secondary">Xilinx Vivado</span>
                     <span class="badge badge-secondary">Programming</span>
-                    <span class="badge badge-secondary">IoT</span>
                   </div>
                 </div>
               </div>
@@ -762,50 +1154,54 @@
     <!-- Tools Section -->
     <section id="tools" class="section">
       <div class="section-container">
-        <h2 class="section-title">Tools & Technologies</h2>
+        <h2 class="section-title"><span lang="en">Skills &amp; Tools</span><span lang="de">Kenntnisse &amp; Werkzeuge</span></h2>
         <div class="grid grid-3">
           <div class="card tools-card">
             <div class="card-content">
-              <h3>Design & Simulation</h3>
+              <h3><span lang="en">Hardware &amp; FPGA</span><span lang="de">Hardware &amp; FPGA</span></h3>
               <div class="badge-container">
-                <span class="badge badge-outline">KiCad</span>
-                <span class="badge badge-outline">SPICE</span>
-                <span class="badge badge-outline">LTspice</span>
-                <span class="badge badge-outline">Xilinx Vivado</span>
-                <span class="badge badge-outline">Xilinx ISE</span>
-                <span class="badge badge-outline"
-                  >Advanced Design System (ADS)</span
-                >
-                <span class="badge badge-outline">CubeMX</span>
+                <span class="badge badge-outline">Microchip PolarFire / PolarFire SoC</span>
+                <span class="badge badge-outline">RISC-V</span>
+                <span class="badge badge-outline">Space Electronics</span>
+                <span class="badge badge-outline">Analog Circuit Design</span>
+                <span class="badge badge-outline">Digital Circuit Design</span>
+                <span class="badge badge-outline">STM32</span>
+                <span class="badge badge-outline">ESP32</span>
+                <span class="badge badge-outline">Raspberry Pi</span>
+                <span class="badge badge-outline">Arduino</span>
               </div>
             </div>
           </div>
 
           <div class="card tools-card">
             <div class="card-content">
-              <h3>Programming</h3>
+              <h3><span lang="en">Design &amp; Simulation</span><span lang="de">Design &amp; Simulation</span></h3>
               <div class="badge-container">
-                <span class="badge badge-outline">C/C++</span>
-                <span class="badge badge-outline">C#</span>
-                <span class="badge badge-outline">Python</span>
+                <span class="badge badge-outline">Altium Designer</span>
+                <span class="badge badge-outline">KiCad</span>
+                <span class="badge badge-outline">Xilinx Vivado</span>
+                <span class="badge badge-outline">Xilinx ISE</span>
+                <span class="badge badge-outline">SPICE</span>
+                <span class="badge badge-outline">LTspice</span>
+                <span class="badge badge-outline">Advanced Design System (ADS)</span>
+                <span class="badge badge-outline">STM32CubeMX</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card tools-card">
+            <div class="card-content">
+              <h3><span lang="en">Programming</span><span lang="de">Programmierung</span></h3>
+              <div class="badge-container">
                 <span class="badge badge-outline">VHDL</span>
+                <span class="badge badge-outline">C</span>
+                <span class="badge badge-outline">C++</span>
+                <span class="badge badge-outline">Python</span>
+                <span class="badge badge-outline">C#</span>
                 <span class="badge badge-outline">Assembly</span>
                 <span class="badge badge-outline">MATLAB</span>
                 <span class="badge badge-outline">JavaScript</span>
-                <span class="badge badge-outline">HTML/CSS</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="card tools-card">
-            <div class="card-content">
-              <h3>Platforms</h3>
-              <div class="badge-container">
-                <span class="badge badge-outline">Arduino</span>
-                <span class="badge badge-outline">Raspberry Pi</span>
-                <span class="badge badge-outline">STM32</span>
-                <span class="badge badge-outline">ESP32</span>
-                <span class="badge badge-outline">FPGA</span>
+                <span class="badge badge-outline">Git / GitHub</span>
               </div>
             </div>
           </div>
@@ -813,270 +1209,114 @@
       </div>
     </section>
 
-    <!-- Working Section -->
-    <section id="working" class="section section-bg">
+    <!-- Certifications -->
+    <section id="certifications" class="section section-bg">
       <div class="section-container">
-        <h2 class="section-title section-title-left">
-          Previous Work Experience
-        </h2>
-        <div class="space-y">
-          <div class="card timeline-card">
-            <div class="card-content card-content-lg">
-              <div class="timeline-header">
-                <div>
-                  <h3 class="timeline-title">Research Assistant</h3>
-                  <p class="timeline-company">Universität Siegen</p>
-                  <p class="timeline-description">
-                    Worked on LiDAR systems to enhance both hardware and
-                    software components, improving overall precision and
-                    reliability. Diagnosed and resolved system bottlenecks to
-                    ensure stable, high-performance operation. Led optimizations
-                    in high-frequency chair projects, streamlining processes and
-                    increasing efficiency.
-                  </p>
-                </div>
-                <div class="timeline-date">2025 - 2026</div>
+        <h2 class="section-title"><span lang="en">Certifications</span><span lang="de">Zertifikate</span></h2>
+        <div class="card timeline-card">
+          <div class="card-content card-content-lg">
+            <ul class="cert-list">
+              <li>
+                <strong>Microsoft Security Essentials Professional Certificate</strong>
+                <span class="cert-meta">Microsoft &amp; LinkedIn · <span lang="en">Feb 2025</span><span lang="de">Feb. 2025</span></span>
+              </li>
+              <li>
+                <strong>Career Essentials in Cybersecurity</strong>
+                <span class="cert-meta">Microsoft &amp; LinkedIn</span>
+              </li>
+              <li>
+                <strong>Career Essentials in Software Development</strong>
+                <span class="cert-meta">Microsoft &amp; LinkedIn</span>
+              </li>
+              <li>
+                <strong>Career Essentials in GitHub Professional Certificate</strong>
+                <span class="cert-meta">GitHub</span>
+              </li>
+              <li>
+                <strong><span lang="en">LinkedIn Skill Assessments: C, C++, Python</span><span lang="de">LinkedIn-Kompetenztests: C, C++, Python</span></strong>
+                <span class="cert-meta"><span lang="en">Passed</span><span lang="de">Bestanden</span></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Languages Section -->
+    <section id="languages" class="section">
+      <div class="section-container">
+        <h2 class="section-title"><span lang="en">Languages</span><span lang="de">Sprachen</span></h2>
+        <div class="grid grid-3">
+          <div class="card language-card">
+            <div class="card-content">
+              <div class="language-header">
+                <h3 class="language-title"><span lang="en">Persian</span><span lang="de">Persisch</span></h3>
+                <span><span lang="en">Native</span><span lang="de">Muttersprache</span></span>
               </div>
-              <div class="badge-container">
-                <span class="badge badge-secondary"
-                  >Precision Optimization</span
-                >
-                <span class="badge badge-secondary"
-                  >High-Frequency Hardware</span
-                >
-                <span class="badge badge-secondary">System Stability</span>
-              </div>
-              <div class="timeline-highlight">
-                <p>
-                  Key Achievement: Significantly improved system accuracy,
-                  reliability, and operational efficiency across multiple
-                  complex projects.
-                </p>
-              </div>
+              <div class="progress-bar"><div class="progress-fill progress-100"></div></div>
             </div>
           </div>
-
-          <div class="card timeline-card">
-            <div class="card-content card-content-lg">
-              <div class="timeline-header">
-                <div>
-                  <h3 class="timeline-title">
-                    Senior Software Developer & System Administrator
-                  </h3>
-                  <p class="timeline-company">H&B Software Studios</p>
-                  <p class="timeline-description">
-                    Designed and validated electronic circuits for medical
-                    devices, ensuring compliance with FDA regulations.
-                    Specialized in low-power analog circuits and biomedical
-                    signal processing for patient monitoring systems.
-                  </p>
-                </div>
-                <div class="timeline-date">2024 — 2025</div>
+          <div class="card language-card">
+            <div class="card-content">
+              <div class="language-header">
+                <h3 class="language-title"><span lang="en">English</span><span lang="de">Englisch</span></h3>
+                <span><span lang="en">Native</span><span lang="de">Muttersprache</span></span>
               </div>
-              <div class="badge-container">
-                <span class="badge badge-secondary"
-                  >Server & Network Management</span
-                >
-                <span class="badge badge-secondary">IT Security</span>
-                <span class="badge badge-secondary">Software Development</span>
-                <span class="badge badge-secondary">Software Optimization</span>
-              </div>
-              <div class="timeline-highlight timeline-highlight-accent">
-                <p>
-                  Key Achievement: Ensured continuous system reliability and
-                  delivered business-critical applications efficiently while
-                  enhancing overall security and code quality.
-                </p>
-              </div>
+              <div class="progress-bar"><div class="progress-fill progress-100"></div></div>
             </div>
           </div>
-
-          <div class="card timeline-card">
-            <div class="card-content card-content-lg">
-              <div class="timeline-header">
-                <div>
-                  <h3 class="timeline-title">Teaching Assistant</h3>
-                  <p class="timeline-company">Amir Kabir University</p>
-                  <p class="timeline-description">
-                    Supported lectures and labs in Logic Circuits, Computer
-                    Architecture, and Advanced Programming for over 100
-                    students. Designed practical exercises and advanced digital
-                    components, including accelerators and CPU-level modules, to
-                    clarify complex concepts and improve engagement. Provided
-                    one-on-one mentorship, helping students strengthen both
-                    theoretical understanding and coding proficiency.
-                  </p>
-                </div>
-                <div class="timeline-date">2022 — 2023</div>
+          <div class="card language-card">
+            <div class="card-content">
+              <div class="language-header">
+                <h3 class="language-title"><span lang="en">German</span><span lang="de">Deutsch</span></h3>
+                <span><span lang="en">Intermediate</span><span lang="de">Mittelstufe</span></span>
               </div>
-              <div class="badge-container">
-                <span class="badge badge-secondary">Digital Design</span>
-                <span class="badge badge-secondary">Circuit Design</span>
-                <span class="badge badge-secondary">FPGA Design</span>
-                <span class="badge badge-secondary">IoT Systems</span>
-                <span class="badge badge-secondary">VHDL</span>
-              </div>
-              <div class="timeline-highlight timeline-highlight-chart3">
-                <p>
-                  Key Achievement: Enhanced student learning outcomes and
-                  hands-on experience while contributing to the development of
-                  high-level digital design projects.
-                </p>
-              </div>
+              <div class="progress-bar"><div class="progress-fill progress-60 progress-fill-chart3"></div></div>
+              <p class="language-description">
+                <span lang="en">Limited working proficiency.</span>
+                <span lang="de">Eingeschränkte Berufssprachkenntnisse.</span>
+              </p>
             </div>
           </div>
         </div>
       </div>
     </section>
+
     <!-- Contact Section -->
-    <section id="contact" class="section">
+    <section id="contact" class="section section-bg">
       <div class="section-container contact-container">
-        <h2 class="section-title">Contact Me</h2>
+        <h2 class="section-title"><span lang="en">Contact Me</span><span lang="de">Kontakt</span></h2>
         <p class="contact-description">
-          I'm always open to discussing new projects, creative ideas, or
-          opportunities to be part of your vision. Feel free to reach out!
+          <span lang="en">I'm always open to discussing new projects, ideas or opportunities. Feel free to reach out!</span>
+          <span lang="de">Ich freue mich jederzeit über neue Projekte, Ideen oder Möglichkeiten. Schreiben Sie mir gerne!</span>
         </p>
         <div class="grid grid-3">
           <div class="card contact-card">
             <div class="contact-icon">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke-width="1.5"
-                stroke="currentColor"
-                class="icon"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"
-                />
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
               </svg>
             </div>
-            <h3>Email</h3>
-            <p>
-              <a href="mailto:sinaheidari2000@outlook.com"
-                >sinaheidari2000@outlook.com</a
-              >
-            </p>
+            <h3>E-Mail</h3>
+            <p><a href="mailto:sinaheidari2000@outlook.com">sinaheidari2000@outlook.com</a></p>
           </div>
           <div class="card contact-card">
             <div class="contact-icon">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                fill="currentColor"
-                viewBox="0 0 24 24"
-                class="icon"
-              >
-                <path
-                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
-                />
+              <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
               </svg>
             </div>
             <h3>LinkedIn</h3>
-            <p>
-              <a href="https://www.linkedin.com/in/sinaheidari2000/"
-                >sinaheidari2000</a
-              >
-            </p>
+            <p><a href="https://www.linkedin.com/in/sinaheidari2000/" target="_blank" rel="noopener">sinaheidari2000</a></p>
           </div>
           <div class="card contact-card">
             <div class="contact-icon">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                fill="currentColor"
-                viewBox="0 0 24 24"
-                class="icon"
-              >
-                <path
-                  d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
-                />
+              <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
               </svg>
             </div>
             <h3>GitHub</h3>
-            <a href="https://github.com/HeidariSina">HeidariSina</a>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- Languages Section -->
-    <section id="languages" class="section section-bg">
-      <div class="section-container">
-        <h2 class="section-title">Languages & Proficiency</h2>
-        <div class="grid grid-2">
-          <div class="card language-card">
-            <div class="card-content">
-              <div class="language-header">
-                <h3 class="language-title">English</h3>
-                <span>Native</span>
-              </div>
-              <div class="progress-bar">
-                <div class="progress-fill progress-100"></div>
-              </div>
-              <p class="language-description">
-                Fluent in reading, writing, and speaking. Excellent
-                communication skills.
-              </p>
-            </div>
-          </div>
-
-          <div class="card language-card">
-            <div class="card-content">
-              <div class="language-header">
-                <h3 class="language-title">Persian</h3>
-                <span>Native</span>
-              </div>
-              <div class="progress-bar">
-                <div class="progress-fill progress-100"></div>
-              </div>
-              <p class="language-description">
-                Fluent in reading, writing, and speaking. Excellent
-                communication skills.
-              </p>
-            </div>
-          </div>
-
-          <div class="card language-card">
-            <div class="card-content">
-              <div class="language-header">
-                <h3 class="language-title">German</h3>
-                <span>Intermediate</span>
-              </div>
-              <div class="progress-bar">
-                <div
-                  class="progress-fill progress-60 progress-fill-chart3"
-                ></div>
-              </div>
-              <p class="language-description">
-                Conversational skills with a good understanding of grammar and
-                vocabulary.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CV Download Section -->
-    <section id="cv" class="section">
-      <div class="section-container cv-container">
-        <div class="cv-card-container">
-          <div class="card cv-card">
-            <div class="card-content cv-card-content">
-              <h3 class="cv-title">Professional CV</h3>
-              <p class="cv-description">
-                Complete PDF with all experience, education, and technical
-                skills
-              </p>
-              <a
-                href="./attachments/SinaHeidari_CV.pdf"
-                download
-                class="btn-primary cv-download-btn"
-              >
-                Download CV
-              </a>
-            </div>
+            <p><a href="https://github.com/HeidariSina" target="_blank" rel="noopener">HeidariSina</a></p>
           </div>
         </div>
       </div>
@@ -1086,10 +1326,33 @@
     <footer class="footer">
       <div class="footer-container">
         <div class="footer-bottom">
-          <p>&copy; 2022 Sina Heidari. All rights reserved.</p>
-          <p>Designed and built with care.</p>
+          <p>&copy; <span id="year">2026</span> Sina Heidari. <span lang="en">All rights reserved.</span><span lang="de">Alle Rechte vorbehalten.</span></p>
+          <p><span lang="en">Munich, Germany</span><span lang="de">München, Deutschland</span></p>
         </div>
       </div>
     </footer>
+
+    <script>
+      (function () {
+        var titles = {
+          en: "Sina Heidari – Tech Lead, Space-Grade Electronics",
+          de: "Sina Heidari – Tech Lead, Raumfahrtelektronik",
+        };
+        var buttons = document.querySelectorAll(".lang-toggle button");
+        function setLang(lang) {
+          document.documentElement.lang = lang;
+          document.title = titles[lang];
+          buttons.forEach(function (b) {
+            b.setAttribute("aria-pressed", b.dataset.lang === lang ? "true" : "false");
+          });
+          try { localStorage.setItem("lang", lang); } catch (e) {}
+        }
+        buttons.forEach(function (b) {
+          b.addEventListener("click", function () { setLang(b.dataset.lang); });
+        });
+        setLang(document.documentElement.lang === "de" ? "de" : "en");
+        document.getElementById("year").textContent = new Date().getFullYear();
+      })();
+    </script>
   </body>
 </html>
